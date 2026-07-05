@@ -1,0 +1,2 @@
+ferromagnetic (000/111): classical_KL=0.0000 quantum_KL=0.0000
+one-hot (001/010/100): classical_KL=0.0881 quantum_KL=0.0447
